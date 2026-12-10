@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ZeroCross/ZeroCross.vcxproj" Id="0d76ba7e-2f3d-4393-941a-8cf5f0ff4cde" />
+</Solution>
